@@ -38,8 +38,8 @@ The app is built by GitHub Actions as unsigned IPAs. Sign them with your own cer
 1. Fork or clone this repository.
 2. In **Settings → Secrets and variables → Actions**, add:
    - `TELEGRAM_API_ID` and `TELEGRAM_API_HASH` — your own, from [my.telegram.org](https://my.telegram.org)
-   - `APPLE_TEAM_ID` — your 10-character Apple team ID
-   - `APP_BUNDLE_ID` — the bundle identifier to build with
+   - `APPLE_TEAM_ID` (optional) — your 10-character Apple team ID
+   - `APP_BUNDLE_ID` (optional) — the bundle identifier to build with, `eu.nichokas.ayugram` by default
 3. Open **Actions → AyuGram iOS → Run workflow** and choose the variant.
 4. Download the IPA from the run's artifacts.
 
